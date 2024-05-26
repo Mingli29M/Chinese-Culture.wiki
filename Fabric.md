@@ -1,0 +1,1 @@
+Fabric is a basic material made out of wool.
